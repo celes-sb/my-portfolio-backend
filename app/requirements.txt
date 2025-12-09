@@ -1,0 +1,5 @@
+cat > requirements.txt <<'REQ'
+fastapi
+uvicorn
+python-dotenv
+REQ
